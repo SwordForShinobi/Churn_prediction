@@ -1,0 +1,16 @@
+<<<<<<< HEAD
+streamlit
+pandas
+scikit-learn
+openpyxl
+numpy
+joblib
+=======
+streamlit
+pandas
+scikit-learn
+openpyxl
+numpy
+joblib
+>>>>>>> 4169b7f (Creating a project)
+xgboost
